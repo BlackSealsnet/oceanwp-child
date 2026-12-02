@@ -7,7 +7,7 @@
   Author: Andyt
   Author URI: https://blackseals.net/
   Template: oceanwp
-  Version: 3.14.1
+  Version: 3.14.2
 */
 
 /* BlackSeals Link Indication */
@@ -38,39 +38,39 @@ table {
   margin-right: 5px !important;
 }
 table th, table td {
-    padding: 10px !important;
-    text-align: left !important;
-    vertical-align: top !important;
-    border-bottom: none !important;
+  padding: 10px !important;
+  text-align: left !important;
+  vertical-align: top !important;
+  border-bottom: none !important;
 }
 table.wp-calendar-table th, table.wp-calendar-table td {
-    padding: 0px !important;
-    text-align: center !important;
-    vertical-align: top !important;
+  padding: 0px !important;
+  text-align: center !important;
+  vertical-align: top !important;
 }
 #respond .comment-form-url {
-    display: none;
+  display: none;
 }
 #respond .comment-form-author,
 #respond .comment-form-email {
-    width: 50%;
+  width: 50%;
 }
 .about-me {
-	position:relative;
-	text-align:center
+  position:relative;
+  text-align:center
 }
 .about-me-avatar img {
-	border-radius: 50%;
+  border-radius: 50%;
 }
 .about-me-social li {
-    display: inline-block;
-    margin-left: 6px;
+  display: inline-block;
+  margin-left: 6px;
 }
 .about-me-social li a {
-    font-size: 25px;
-    text-align: center;
-    line-height: 40px;
-    border-radius: 50%;
+  font-size: 25px;
+  text-align: center;
+  line-height: 40px;
+  border-radius: 50%;
 }
 .blog-entry.grid-entry .thumbnail {
   margin: 1px !important;
@@ -93,36 +93,36 @@ table.wp-calendar-table th, table.wp-calendar-table td {
   padding-bottom: 5px !important;
 }
 .dropdown-menu ul li a.menu-link {
-    font-size: 12px !important;
-    font-weight: 400 !important;
-    line-height: 1.2em !important;
-    letter-spacing: 0.6px !important;
+  font-size: 12px !important;
+  font-weight: 400 !important;
+  line-height: 1.2em !important;
+  letter-spacing: 0.6px !important;
 }
 .error-text a {
-	color: #b7752a !important;
+  color: #b7752a !important;
 }
 .error-text a:hover {
-	color: #333 !important;
+  color: #333 !important;
 }
 .error404-content .error-btn:hover {
-    color: #000 !important;
+  color: #000 !important;
 }
 .footer-widget select {
-	color: #333 !important;
+  color: #333 !important;
 }
 .nav-content {
-    display: block !important;
-    font-size: 11px !important;
-    line-height: 1.8 !important;
-    padding: 5px 0 5px 5px !important;
-    white-space: normal !important;
-    -moz-opacity: .7 !important;
-    -webkit-opacity: .7 !important;
-    opacity: .7 !important;
-    color: black !important;
+  display: block !important;
+  font-size: 11px !important;
+  line-height: 1.8 !important;
+  padding: 5px 0 5px 5px !important;
+  white-space: normal !important;
+  -moz-opacity: .7 !important;
+  -webkit-opacity: .7 !important;
+  opacity: .7 !important;
+  color: black !important;
 }
 .page-header {
-	padding: 10px 0; !important;
+  padding: 10px 0; !important;
 }													   
 .page-numbers {
   color: #000000 !important;
@@ -159,11 +159,11 @@ table.wp-calendar-table th, table.wp-calendar-table td {
   display: none;
 }
 .thumbnail img {
-	margin-left: auto;
+  margin-left: auto;
   margin-right: auto;
   width: auto !important;
-	display: block;
-	height: 150px !important;
+  display: block;
+  height: auto !important;
 }
 .widget_recent_entries li:first-child,  .widget_recent_entries li {
   border: 0px !important;
@@ -171,22 +171,22 @@ table.wp-calendar-table th, table.wp-calendar-table td {
 
 /* BlackSeals Flex Posts */
 .fp-categories {
-	opacity: 1 !important;
+  opacity: 1 !important;
 }
 span.fp-categories a {
   opacity: 1 !important;
   text-decoration: none !important;
-	border-bottom: 1px dotted;
+  border-bottom: 1px dotted;
 }
 .fp-post .fp-readmore a {
-    display: inline-block !important;
-    font-size: 14px !important;
-    color: #b7752a !important;
-    line-height: 1.2 !important;
-	border: none !important;
-	padding: 0px !important;
-	border-radius: 0px !important;
-    text-transform: none !important;
+  display: inline-block !important;
+  font-size: 14px !important;
+  color: #b7752a !important;
+  line-height: 1.2 !important;
+  border: none !important;
+  padding: 0px !important;
+  border-radius: 0px !important;
+  text-transform: none !important;
 }
 .fp-post .fp-readmore a:hover {
   font-size: 16px !important;
@@ -195,8 +195,8 @@ span.fp-categories a {
 
 /* BlackSeals Broken Link Checker */
 .broken_link, a.broken_link {
-	text-decoration: line-through !important;
-	text-decoration-color: darkred !important;
+  text-decoration: line-through !important;
+  text-decoration-color: darkred !important;
 }
 
 /* BlackSeals Ivory Search*/
@@ -206,12 +206,12 @@ span.fp-categories a {
 
 /* BlackSeals NextGEN Gallery */
 .ngg-breadcrumbs {
-    text-transform: none !important;
-    overflow: visible !important;
-	font-weight: bold;
-	font-size: 1.3em;
+  text-transform: none !important;
+  overflow: visible !important;
+  font-weight: bold;
+  font-size: 1.3em;
 }
 .ngg-albumoverview.default-view .ngg-albumtitle {
-    font-size: 17px !important;
-    text-transform: none !important;
+  font-size: 17px !important;
+  text-transform: none !important;
 }
